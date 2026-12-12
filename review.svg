@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<title>Cortex decision review, isolated regression test</title>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0a111a"/><stop offset="1" stop-color="#172c3c"/></linearGradient></defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<g font-family="system-ui, sans-serif" fill="#eaf3fa">
+<text x="54" y="61" font-size="21" letter-spacing="5">CORTEX</text>
+<text x="1140" y="61" text-anchor="end" fill="#b3c9d9" font-size="18">Research notes   /   0.22</text>
+<path stroke="#527084" d="M54 90H1146M54 348H1146" opacity=".55"/>
+<text x="54" y="158" font-size="39" font-weight="550">One move, five decisions.</text>
+<text x="54" y="212" fill="#b3c9d9" font-size="23">What should the analyst remember?</text>
+<text x="54" y="288" fill="#a2e3cf" font-size="26">1 observation</text>
+<text x="265" y="288" fill="#c1d0df" font-size="26">4 overlaps</text>
+<g fill="none" stroke="#688ca7" stroke-width="2">
+<path d="M702 138C864 138 854 222 1030 222M702 180C864 180 854 222 1030 222M702 222H1030M702 264C864 264 854 222 1030 222M702 306C864 306 854 222 1030 222"/>
+</g>
+<g fill="#89aac5"><circle cx="702" cy="138" r="7"/><circle cx="702" cy="180" r="7"/><circle cx="702" cy="264" r="7"/><circle cx="702" cy="306" r="7"/></g>
+<path d="M702 222H1030" stroke="#a2e3cf" stroke-width="3"/>
+<g fill="#a2e3cf"><circle cx="702" cy="222" r="8"/><circle cx="1030" cy="222" r="12"/></g>
+<circle fill="none" stroke="#a2e3cf" cx="1030" cy="222" r="22"/>
+<text x="54" y="390" font-size="18" fill="#b3c9d9">Decision review</text>
+<text x="1140" y="390" text-anchor="end" font-size="18" fill="#b3c9d9">Isolated regression test</text>
+</g></svg>
